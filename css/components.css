@@ -1,0 +1,18 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 22px; border: 1px solid var(--primary); border-radius: 8px; background: var(--primary); color: #fff; font-weight: 700; transition: transform var(--transition), background var(--transition), box-shadow var(--transition); }
+.button:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 12px 24px rgba(37,99,235,.18); }
+.button-small { min-height: 42px; padding-inline: 18px; font-size: .9rem; }
+.button-outline { background: transparent; color: var(--text); border-color: var(--border); }
+.button-outline:hover { background: var(--surface); color: var(--primary); border-color: var(--primary); }
+.button-light { background: #fff; color: #0f172a; border-color: #fff; }
+.button-light:hover { background: #eaf1ff; color: #0f172a; }
+.text-link { display: inline-flex; gap: 8px; align-items: center; color: var(--primary); font-weight: 700; }
+.text-link span { transition: transform var(--transition); }
+.text-link:hover span { transform: translateX(4px); }
+.eyebrow { display: flex; align-items: center; gap: 9px; color: var(--primary); text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 800; }
+.eyebrow span { width: 24px; height: 2px; background: var(--primary); }
+.text-gradient { color: var(--primary); }
+.section-heading h2, .about-detail h2 { margin-top: 12px; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.12; letter-spacing: -.04em; }
+.section-heading h2 span { color: var(--primary); }
+.section-heading.centered { text-align: center; }
+.section-heading.centered .eyebrow { justify-content: center; }
+.section-heading-row { display: flex; align-items: end; justify-content: space-between; margin-bottom: 42px; }

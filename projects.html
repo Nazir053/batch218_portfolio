@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore web development projects by Alex Morgan.">
+  <title>Projects | Alex Morgan</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/reset.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span><span>Alex Morgan</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span><span></span><span class="sr-only">Toggle menu</span></button>
+    <div class="nav-menu" id="nav-menu"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link active" href="projects.html">Projects</a><a class="nav-link" href="services.html">Services</a><a class="nav-link" href="contact.html">Contact</a></div>
+    <div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Switch theme"></button><a class="button button-small" href="contact.html">Hire Me</a></div>
+  </nav></header>
+  <main>
+    <section class="page-hero compact"><div class="container reveal"><p class="eyebrow"><span></span> Portfolio</p><h1>Selected <span class="text-gradient">projects.</span></h1><p>A collection of websites and digital experiences built with purpose.</p></div></section>
+    <section class="section projects-section">
+      <div class="container">
+        <div class="project-toolbar reveal"><div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All Projects</button><button class="filter" data-filter="business">Business</button><button class="filter" data-filter="landing">Landing Pages</button><button class="filter" data-filter="portfolio">Portfolio</button><button class="filter" data-filter="webapp">Web Apps</button><button class="filter" data-filter="ui">UI Design</button></div><label class="search-box"><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Search projects..."><span>⌕</span></label></div>
+        <div class="projects-grid gallery-grid" id="projects-gallery"></div>
+        <p class="empty-state" id="empty-state" hidden>No projects match your search.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">A</span><span>Alex Morgan</span></a><p>Creating thoughtful digital experiences.</p></div><div><h3>Explore</h3><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a></div><div><h3>Connect</h3><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Alex Morgan.</span><a href="#top">Back to top ↑</a></div></footer>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="js/projects-data.js"></script><script src="js/theme.js"></script><script src="js/navigation.js"></script><script src="js/animations.js"></script><script src="js/projects.js"></script><script src="js/main.js"></script>
+</body>
+</html>

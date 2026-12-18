@@ -1,0 +1,8 @@
+const projects = [
+  { id:1,title:"North & Pine Studio",category:"business",description:"A refined portfolio and contact experience for an interior design studio.",technologies:["HTML","CSS","JavaScript"],detailsUrl:"project-details/project-01.html",liveUrl:"#",githubUrl:"https://github.com/" , preview:"north" },
+  { id:2,title:"Orbit Finance",category:"webapp",description:"A clear personal finance dashboard for everyday planning.",technologies:["JavaScript","CSS Grid","UI Design"],detailsUrl:"project-details/project-02.html",liveUrl:"#",githubUrl:"https://github.com/",preview:"orbit" },
+  { id:3,title:"Creative Portfolio",category:"portfolio",description:"An editorial portfolio for a multidisciplinary visual designer.",technologies:["HTML","CSS","Lightbox"],detailsUrl:"project-details/project-03.html",liveUrl:"#",githubUrl:"https://github.com/",preview:"creative" },
+  { id:4,title:"Kopi & Co.",category:"business",description:"A warm, modern website for an independent coffee brand.",technologies:["HTML","CSS","JavaScript"],detailsUrl:"project-details/project-01.html",liveUrl:"#",githubUrl:"https://github.com/",preview:"coffee" },
+  { id:5,title:"Taskflow",category:"ui",description:"A clean productivity interface for focused teams.",technologies:["UI Design","CSS","JavaScript"],detailsUrl:"project-details/project-02.html",liveUrl:"#",githubUrl:"https://github.com/",preview:"task" },
+  { id:6,title:"Escape Travel",category:"landing",description:"A conversion-focused landing page for curated trips.",technologies:["HTML","CSS","Responsive"],detailsUrl:"project-details/project-03.html",liveUrl:"#",githubUrl:"https://github.com/",preview:"travel" }
+];

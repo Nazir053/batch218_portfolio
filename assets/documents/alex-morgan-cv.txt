@@ -1,0 +1,15 @@
+ALEX MORGAN
+Web Developer
+
+Email: hello@alexmorgan.dev
+Location: Dhaka, Bangladesh
+
+PROFILE
+Web developer focused on modern, responsive, accessible websites and digital experiences.
+
+EXPERIENCE
+Senior Frontend Developer - Pixelcraft Studio (2023-Present)
+Web Developer - Independent Freelancer (2021-2023)
+
+SKILLS
+HTML5, CSS3, JavaScript, Git, GitHub, Figma, Responsive Design, Accessibility, SEO
